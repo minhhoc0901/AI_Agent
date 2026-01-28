@@ -1,0 +1,54 @@
+.cart {
+  max-width: 700px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  padding: 2rem 1rem;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+.table th, .table td {
+  padding: 0.5rem;
+  text-align: left;
+}
+.thumb {
+  width: 60px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-right: 0.5rem;
+}
+.qtyInput {
+  width: 50px;
+  padding: 0.2rem;
+  font-size: 1rem;
+}
+.removeBtn {
+  background: #b00;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 0.2rem 0.6rem;
+  transition: background 0.2s;
+}
+.removeBtn:hover {
+  background: #700;
+}
+.summary {
+  margin-top: 1.5rem;
+  font-size: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.empty {
+  color: #888;
+  text-align: center;
+  margin: 2rem 0;
+}
